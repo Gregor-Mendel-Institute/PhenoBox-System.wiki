@@ -20,6 +20,7 @@ A bar chart has the following parameter options
 |barWidth| Sets the width of each bar as a fraction of the full width. Default: 1.0
 
 ### Examples
+
 #### Ungrouped
 ```R
 data <- c(1.0,3.2,6.3)
@@ -37,9 +38,10 @@ ungrouped_bar <- BarChart$new(data = data,
 phenopipe_add_chart(bar)
 ```
  
-![Ungrouped Bar Chart Example](./images/SimpleBarChart.svg)
+![Ungrouped Bar Chart Example](images/SimpleBarChart.svg)
 
-#### Ungrouped
+#### Grouped
+
 ```R
 data <- cbind(c(1.0,3.2),c(1.9,4.0))
 groups <- c("T1","T2")
@@ -56,4 +58,4 @@ grouped_bar <- BarChart$new(data = data,
 list(plots=c(grouped_bar))
 ```
  
-![Grouped Bar Chart Example](./images/GroupedBarChart.svg)
+![Grouped Bar Chart Example](images/GroupedBarChart.svg)
