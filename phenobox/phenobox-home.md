@@ -2,6 +2,8 @@
 
 [Physical Construction](phenobox-construction)
 
+[Setup](phenobox-setup)
+
 [Configuration](phenobox-configuration)
 
 [Camera](phenobox-camera)
