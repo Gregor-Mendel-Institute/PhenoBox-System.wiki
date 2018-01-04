@@ -11,6 +11,6 @@ Welcome to the **PhenoBox-System** wiki!
 [Phenopipe-Postprocess-Server](phenopipe-postprocess/phenopipe-postprocess-home)
 
 
-## System Overview
+# System Overview
 
 [[images/flowchart.jpg]]

@@ -1,4 +1,4 @@
-## Phenopipe IAP Server
+# Phenopipe IAP Server
 
 A key part of the Phenopipe system is the IAP server. 
 

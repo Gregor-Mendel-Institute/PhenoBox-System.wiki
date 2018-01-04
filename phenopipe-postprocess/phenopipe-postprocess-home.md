@@ -1,4 +1,4 @@
-## Phenopipe Postprocessing Server
+# Phenopipe Postprocessing Server
 
 On this server the postprocessing of the IAP analysis results will be performed. 
 You have the possibility to upload your own R scripts to this server which you can select to be applied on the results 
