@@ -28,6 +28,7 @@ To send status updates 2 functions are injected to be used
     * This function takes a character vector of length one to send.
 * setProgress(progress)
     * This function takes a numeric value to send. Usually from 0-100 to represent progress in %.
+
 #### Example
 The following will send a the message "My shiny new status message" and a progress value of 99 to the main server for
 the user to see in the web interface.
@@ -35,6 +36,7 @@ the user to see in the web interface.
 setStatus("My shiny new status message")
 setProgress(99)
 ```
+
 ### Variable and function names
 Don't use names for your functions or your variables that start with 'phenopipe_' because these are reserved for 
 internal use. 
@@ -77,13 +79,13 @@ phenopipe_add_chart(line)
 ```
 For details about how to create the specific plot types please refer to the corresponding wiki pages
 
-[Bar Chart](r-scripting-charts-bar)
+[Bar Chart](charts/r-scripting-charts-bar)
 
-[Box Plot](r-scripting-charts-box)
+[Box Plot](charts/r-scripting-charts-box)
 
-[Line Chart](r-scripting-charts-line)
+[Line Chart](charts/r-scripting-charts-line)
 
-[Scatter Plot](r-scripting-charts-scatter)
+[Scatter Plot](charts/r-scripting-charts-scatter)
 
 
 
