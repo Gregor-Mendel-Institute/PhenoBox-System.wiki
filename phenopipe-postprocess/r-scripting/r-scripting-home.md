@@ -12,6 +12,7 @@ a user know what the script is doing at the moment via a defined interface)
 
 [Scripting Conventions](r-scripting-conventions)
 
-[Charting](charts/)
+[Charting](charts/r-scripting-charts-home)
+
 [Roadmap](r-scripting-roadmap)
 
