@@ -1,11 +1,11 @@
 ## Overview
 
-[Physical Construction](phenobox-construction.md)
+[Physical Construction](phenobox-construction)
 
-[Configuration](phenobox-configuration.md)
+[Configuration](phenobox-configuration)
 
-[Camera](phenobox-camera.md)
+[Camera](phenobox-camera)
 
-[Motor Controller Setup](phenobox-motor-controller.md)
+[Motor Controller Setup](phenobox-motor-controller)
 
-[Technical Details](technical/phenobox-tech-home.md) ;TODO remove folder
+[Technical Details](technical/phenobox-tech-home) ;TODO remove folder

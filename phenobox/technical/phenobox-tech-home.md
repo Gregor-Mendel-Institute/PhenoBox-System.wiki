@@ -1,5 +1,5 @@
 ## Technical Details
 
-[Electronics](phenobox-tech-hw.md)
+[Electronics](phenobox-tech-hw)
 
-[Software](phenobox-tech-sw.md)
+[Software](phenobox-tech-sw)

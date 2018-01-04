@@ -49,7 +49,7 @@ This page will outline the required software setup to get the Phenobox up and ru
     pip install -r requirements
     ```
  1. Create a file called 'production_config.py' under 'phenobox/config' and fill it according to the 
-    [description of a sample file](phenobox-configuration.md)
+    [description of a sample file](phenobox-configuration)
  
  1. Set up a cronjob for user pi to execute the autorun.sh script on reboot
     * Use the following to create a new cronjob
