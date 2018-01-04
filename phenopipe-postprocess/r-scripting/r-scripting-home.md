@@ -10,6 +10,8 @@ The Scripts are executed inside the JVM (Java Virtual Machine) with Renjin so yo
 But using Renjin enables a lot of possibilities to get the most out of the scripts (e.g: sending status messages to let
 a user know what the script is doing at the moment via a defined interface) 
 
+[Scripting Conventions](r-scripting-conventions)
 
-
+[Charting](charts/)
+[Roadmap](r-scripting-roadmap)
 

@@ -76,5 +76,14 @@ line <- LineChart$new(data = data,
 phenopipe_add_chart(line)
 ```
 For details about how to create the specific plot types please refer to the corresponding wiki pages
-<!-- TODO Interface description + examples -->
+
+[Bar Chart](r-scripting-charts-bar)
+
+[Box Plot](r-scripting-charts-box)
+
+[Line Chart](r-scripting-charts-line)
+
+[Scatter Plot](r-scripting-charts-scatter)
+
+
 
