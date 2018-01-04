@@ -18,4 +18,4 @@ server code and the actual R scripts and can execute multiple scripts in paralle
 
 [Setup](phenopipe-postprocess-setup)
 
-[R Scripting](r-scripting-home)
+[R Scripting](r-scripting/r-scripting-home)
