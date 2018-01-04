@@ -2,7 +2,7 @@
 
 To use a scatter chart you have to import the according classes via:
 ```R
-import(at.gmi.djamei.viz.charts.gral.ScatterPlot)
+import(at.gmi.djamei.viz.charts.gral.ScatterChart)
 ```
 
 ### Parameters

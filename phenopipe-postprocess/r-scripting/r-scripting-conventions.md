@@ -81,11 +81,11 @@ For details about how to create the specific plot types please refer to the corr
 
 [Bar Chart](charts/r-scripting-charts-bar)
 
-[Box Plot](charts/r-scripting-charts-box)
+[Box Chart](charts/r-scripting-charts-box)
 
 [Line Chart](charts/r-scripting-charts-line)
 
-[Scatter Plot](charts/r-scripting-charts-scatter)
+[Scatter Chart](charts/r-scripting-charts-scatter)
 
 
 

@@ -2,7 +2,7 @@
 
 To use a line chart you have to import the according classes via:
 ```R
-import(at.gmi.djamei.viz.charts.gral.LinePlot)
+import(at.gmi.djamei.viz.charts.gral.LineChart)
 ```
 
 ### Parameters

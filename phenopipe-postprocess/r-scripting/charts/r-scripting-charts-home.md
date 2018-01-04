@@ -4,8 +4,8 @@
 
 [Bar Chart](r-scripting-charts-bar)
 
-[Box Plot](r-scripting-charts-box)
+[Box Chart](r-scripting-charts-box)
 
 [Line Chart](r-scripting-charts-line)
 
-[Scatter Plot](r-scripting-charts-scatter)
+[Scatter Chart](r-scripting-charts-scatter)
