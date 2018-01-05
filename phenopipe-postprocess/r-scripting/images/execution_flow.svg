@@ -87,11 +87,10 @@
         <path d="M-539 -253 L-539 -207.1562 L1051 -207.1562 L1051 -253 Z"/>
       </clipPath>
     </defs>
-    <g fill="white" text-rendering="geometricPrecision" shape-rendering="geometricPrecision" transform="translate(539,253)" stroke="white">
-      <rect x="-539" width="1590" height="688" y="-253" clip-path="url(#clipPath2)" stroke="none"/>
-    </g>
     <g fill="gray" text-rendering="geometricPrecision" shape-rendering="geometricPrecision" stroke="gray">
       <line y2="-46" fill="none" x1="-31" clip-path="url(#clipPath1)" x2="-31" y1="-48"/>
+    </g>
+    <g fill="gray" text-rendering="geometricPrecision" shape-rendering="geometricPrecision" stroke="gray">
       <line y2="-47" fill="none" x1="-32" clip-path="url(#clipPath1)" x2="-30" y1="-47"/>
       <line y2="-16" fill="none" x1="-31" clip-path="url(#clipPath1)" x2="-31" y1="-18"/>
       <line y2="-17" fill="none" x1="-32" clip-path="url(#clipPath1)" x2="-30" y1="-17"/>
@@ -3009,7 +3008,7 @@
     </g>
     <g text-rendering="geometricPrecision" stroke-miterlimit="1.45" shape-rendering="geometricPrecision" transform="matrix(1,0,0,1,539,253)" stroke-linecap="butt">
       <ellipse rx="65" fill="none" ry="20" clip-path="url(#clipPath2)" cx="-458.25" cy="72.5"/>
-      <text x="-506.7305" font-size="16px" y="78.5469" clip-path="url(#clipPath2)" font-family="sans-serif" stroke="none" xml:space="preserve">Invoke Stack</text>
+      <text x="-476.2344" font-size="16px" y="78.5469" clip-path="url(#clipPath2)" font-family="sans-serif" stroke="none" xml:space="preserve">Start</text>
     </g>
     <g fill="url(#linearGradient2)" text-rendering="geometricPrecision" shape-rendering="geometricPrecision" transform="matrix(1,0,0,1,539,253)" stroke="url(#linearGradient2)">
       <path d="M50 52.5 L130 52.5 L130 92.5 L50 92.5 Z" stroke="none" clip-path="url(#clipPath2)"/>
