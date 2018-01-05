@@ -87,5 +87,9 @@ For details about how to create the specific plot types please refer to the corr
 
 [Scatter Chart](charts/r-scripting-charts-scatter)
 
+### Execution flow
+
+![Postprocessing Stack Execution Flow](images/execution_flow.svg)
+
 
 
