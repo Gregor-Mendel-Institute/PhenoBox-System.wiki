@@ -58,4 +58,5 @@ grouped_bar <- BarChart$new(data = data,
 list(plots=c(grouped_bar))
 ```
  
-![Grouped Bar Chart Example](images/GroupedBarChart.svg)
+
+[[/phenopipe-postprocess/r-scripting/charts/images/GroupedBarChart.jpg]]
