@@ -30,5 +30,6 @@ yLabel = "Value",
 title = "Box Chart")
 phenopipe_add_chart(box)
 ```
-![Box Chart Example](./images/BoxChart.svg)
+
+[[/phenopipe-postprocess/r-scripting/charts/images/BoxChart.jpg]]
 
