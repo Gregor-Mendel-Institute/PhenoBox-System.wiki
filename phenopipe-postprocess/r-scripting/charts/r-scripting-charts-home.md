@@ -1,6 +1,6 @@
 ##Charts
 
-;Describe why seperate plotting interface is necessary
+<!--Describe why seperate plotting interface is necessary-->
 
 [Bar Chart](r-scripting-charts-bar)
 
