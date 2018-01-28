@@ -10,4 +10,4 @@
 
 [Motor Controller Setup](phenobox-motor-controller)
 
-[Technical Details](technical/phenobox-tech-home) ;TODO remove folder
+[Technical Details](phenobox-tech-home)

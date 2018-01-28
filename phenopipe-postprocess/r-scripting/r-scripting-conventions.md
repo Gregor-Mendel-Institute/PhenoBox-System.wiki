@@ -89,17 +89,17 @@ phenopipe_add_chart(line)
 ```
 For details about how to create the specific plot types please refer to the corresponding wiki pages
 
-[Bar Chart](charts/r-scripting-charts-bar)
+[Bar Chart](r-scripting-charts-bar)
 
-[Box Chart](charts/r-scripting-charts-box)
+[Box Chart](r-scripting-charts-box)
 
-[Line Chart](charts/r-scripting-charts-line)
+[Line Chart](r-scripting-charts-line)
 
-[Scatter Chart](charts/r-scripting-charts-scatter)
+[Scatter Chart](r-scripting-charts-scatter)
 
 ### Execution flow
 
-![Postprocessing Stack Execution Flow](images/execution_flow.svg)
+[[./images/execution_flow.svg]]
 
 
 
