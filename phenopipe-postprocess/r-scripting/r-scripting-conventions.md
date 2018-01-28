@@ -7,7 +7,16 @@ The access is restricted to this directory and any descendents the scripts may c
 
 If any script tries to access other files or directories the script will be aborted with an exception.
 ### Input
-Each stack gets the name of the IAP report file as a global variable called 'data_file_name'
+Each stack gets some metadata passed by the server. It is stored in the gloabl variable 'phenopipe_metadata' and is a named list.
+It contains the following entries:
+
+| Key   |   Description |
+| ---- | ---- |
+| data_file_name | Indicates the name of the file of the filtered IAP report. It is located at the root of the working directory |
+| control_treatment_name | The name of the treatment which represents the control group. Matches an entry in the column 'treatment' of the IAP report |
+
+The IAP report file is filtered and copied to the working directory of the stack before executing the R code. The filtering
+is based on the current state of excluded snapshots on the main Phenopipe server.
 
 ### Passing values to next script
 The result of the last command in a script will be passed to the next script in the stack. 
@@ -24,9 +33,9 @@ The upcoming script can then access a global variable with the name 'phenopipe_i
       
 ### Status Updates
 To send status updates 2 functions are injected to be used
-* setStatus(msg)
+* phenopipe_set_status(msg)
     * This function takes a character vector of length one to send.
-* setProgress(progress)
+* phenopipe_set_progress(progress)
     * This function takes a numeric value to send. Usually from 0-100 to represent progress in %.
 
 #### Example
@@ -38,8 +47,9 @@ setProgress(99)
 ```
 
 ### Variable and function names
-Don't use names for your functions or your variables that start with 'phenopipe_' because these are reserved for 
-internal use. 
+Do not use names for your functions or your variables that start with the prefix 'phenopipe_' because these are reserved for 
+internal use, but you are free to access them.
+Doing so may lead to unexpected behaviour.
    
 ### Plotting
     
