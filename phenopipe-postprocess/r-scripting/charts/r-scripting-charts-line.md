@@ -41,5 +41,6 @@ phenopipe_add_chart(line)
 Be aware that the order of the groups factor matters. Therefore we specify the order of
 the factor explicitely by providing the levels parameter.
  
-![Line Plot Example](images/LineChart.svg)
+
+[[/phenopipe-postprocess/r-scripting/charts/images/LineChart.jpg]]
 
