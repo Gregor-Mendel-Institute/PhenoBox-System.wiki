@@ -37,5 +37,6 @@ scatter <- ScatterChart$new(data = data,
 )
 phenopipe_add_chart(scatter)
 ```
-![Scatter Plot Example](./images/ScatterChart.svg)
+
+[[/phenopipe-postprocess/r-scripting/charts/images/ScatterChart.jpg]]
 
