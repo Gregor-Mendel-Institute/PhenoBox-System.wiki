@@ -55,7 +55,7 @@ grouped_bar <- BarChart$new(data = data,
     yLabel = "Y",
     title = "Grouped Bar Chart"
 )
-list(plots=c(grouped_bar))
+phenopipe_add_chart(grouped_bar)
 ```
  
 
