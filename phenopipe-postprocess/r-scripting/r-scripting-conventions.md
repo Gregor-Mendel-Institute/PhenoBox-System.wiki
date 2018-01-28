@@ -99,7 +99,7 @@ For details about how to create the specific plot types please refer to the corr
 
 ### Execution flow
 
-[[execution_flow.svg]]
+[[phenopipe-postprocess/r-scripting/images/execution_flow.svg]]
 
 
 
