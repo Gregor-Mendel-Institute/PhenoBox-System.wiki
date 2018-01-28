@@ -99,7 +99,7 @@ For details about how to create the specific plot types please refer to the corr
 
 ### Execution flow
 
-![Postprocessing Stack Execution Flow](execution_flow.svg)
+[[execution_flow.svg|alt=Postprocessing Stack Execution Flow]]
 
 
 
