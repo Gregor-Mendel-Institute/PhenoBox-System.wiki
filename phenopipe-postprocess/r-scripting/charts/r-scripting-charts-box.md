@@ -20,15 +20,14 @@ A box chart has the following parameter options
 ### Example
 ```R
 data<- c(1,5.3,21,3.3,9,12.2,1.5,6,9,10)
-groups <-c("Group1","Group1","Group1","Group1","Group1","Group2","Group2","Group2","Group2","Group2")
-box <- BoxChart$new(
-    data = data,
-    groups=as.factor(groups),
-    colors = colors,
-    xLabel = "Treatments",
-    yLabel = "Value",
-    title = "Box Chart"
-)
+groups <-c("Infected","Infected","Infected","Infected","Infected","Control","Control","Control","Control","Control")
+
+box <- BoxChart$new(data = data,
+groups=factor(groups, levels=unique(groups)),
+colors = colors,
+xLabel = "Treatments",
+yLabel = "Value",
+title = "Box Chart")
 phenopipe_add_chart(box)
 ```
 ![Box Chart Example](./images/BoxChart.svg)
