@@ -16,6 +16,5 @@ An R installation is not required because we internally use [Renjin](http://www.
 This results in faster code execution than standard R and additionally we can easily communication between the Java 
 server code and the actual R scripts and can execute multiple scripts in parallel.
 
-[Setup](phenopipe-postprocess-setup)
 
 [R Scripting](r-scripting-home)
