@@ -1,1 +1,73 @@
 ## Phenopipe Postprocessing Server Setup
+
+First you need to [install MongoDb](https://docs.mongodb.com/v3.4/installation/#tutorials) 3.4. 
+
+### System Configuration
+
+First create a new user and group for running the phenopipe application:
+
+```bash
+sudo adduser -r -s /sbin/nologin phenopipe
+```
+
+Next create the directory to which we want to install the application and give our user access:
+
+```bash
+sudo mkdir /var/www/phenopipe
+sudo chown phenopipe:phenopipe /var/www/phenopipe/
+```
+
+If you don't have git installed alread install it (e.g. for centOS)
+
+```bash
+yum install git
+```
+
+### Building the application
+
+To build and install the application you have to download the source code to your server via 
+
+```bash
+git clone https://github.com/Gregor-Mendel-Institute/PhenoBox-System.git
+```
+
+Now you have to create the according resource files to configure the system:
+
+
+Afterwards you have to run the following commands:
+```bash 
+cd PhenoBox-System/phenopipe-postprocess-server
+./gradlew build
+sudo tar -xvf build/distributions/phenopipe-postprocess-server.tar -C /var/www/phenopipe
+sudo chown -R phenopipe:phenopipe /var/www/phenopipe/phenopipe-postprocess-server/
+``` 
+
+Now that the application has been built and installed we have to create a service to start it automatically
+
+### Installation and Autostart
+Now that the application is built we have to create a service to start it automatically
+Using systemd we can do the following:
+Create the service description at `/etc/systemd/system/phenopipe-postprocess-server.service`
+This file should look like this:
+```ini
+[Unit]
+Description=Phenopipe Postprocessing service
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+ExecStart=/var/www/phenopipe/phenopipe-postprocess-server/bin/phenopipe-postprocess-server
+
+User=phenopipe
+Group=phenopipe
+
+[Install]
+WantedBy=multi-user.target
+```
+
+To start and enable the service do the following:
+````bash
+sudo systemctl daemon-reload
+sudo sytemctl enable phenopipe-postprocess-server
+````
+Now the server should start everytime you restart the system.
