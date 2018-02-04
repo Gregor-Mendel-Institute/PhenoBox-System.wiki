@@ -31,7 +31,13 @@ To build and install the application you have to download the source code to you
 git clone https://github.com/Gregor-Mendel-Institute/PhenoBox-System.git
 ```
 
-Now you have to create the according resource files to configure the system:
+Now you have to create/adapt some configuration files in order to build it successfully.
+Under 'PhenoBox-System/phenopipe-postprocess-server/src/main/resources/' you have to add a file called 'shared_folder_map.properties'.
+This file should contain the mapping from your smb file share (its SMB URL) to the local mount point. 
+It should look like the following.
+```properties
+smb\://url.of.your.server/share=/your/local/mountpoint/
+```
 
 
 Afterwards you have to run the following commands:
