@@ -1,5 +1,9 @@
 # Phenopipe IAP Server
 
+[Setup](phenopipe-iap-setup)
+
+[Roadmap](phenopipe-iap-roadmap)
+
 A key part of the Phenopipe system is the IAP server. 
 
 On this instance the actual image analysis is performed by using [IAP](https://openimageanalysisgroup.github.io/IAP/). 
@@ -23,5 +27,4 @@ For creation and tuning of IAP pipelines please refer to the [original documenta
 
 To create these pipelines you need an IAP installation or you use Pipelines created by other people.
 
-[Setup](phenopipe-iap-setup)
-[Roadmap](phenopipe-iap-roadmap)
+
