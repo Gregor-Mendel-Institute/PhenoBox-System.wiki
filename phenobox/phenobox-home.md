@@ -1,5 +1,7 @@
 # Phenobox
 
+[Color Codes](phenobox-color-codes)
+
 [Physical Construction](phenobox-construction)
 
 [Setup](phenobox-setup)
