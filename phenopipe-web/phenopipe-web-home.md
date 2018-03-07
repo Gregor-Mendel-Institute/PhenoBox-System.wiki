@@ -2,6 +2,8 @@
 
 This is the central application of the phenobox system where projects are created, stored and managed.
 
+[Printer](phenopipe-web-printer)
+
 ## Features
 * Create Projects
 * Edit Projects
