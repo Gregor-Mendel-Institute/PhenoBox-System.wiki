@@ -37,7 +37,7 @@ It should look like the following.
 smb\://url.of.your.server/share=/your/local/mountpoint/
 ```
 
-Afterwards you have to run the following commands:
+Afterwards you have to run the following commands as the phenopipe user (e.g. sudo -u phenopipe bash):
 ```bash 
 cd PhenoBox-System/phenopipe-iap-server
 ./gradlew build
