@@ -37,7 +37,7 @@ It should look like the following.
 smb\://url.of.your.server/share=/your/local/mountpoint/
 ```
 
-Afterwards you have to run the following commands as the phenopipe user (e.g. sudo -u phenopipe bash):
+Afterwards you have to run the following commands:
 ```bash 
 cd PhenoBox-System/phenopipe-iap-server
 ./gradlew build
@@ -74,8 +74,7 @@ sudo sytemctl enable phenopipe-iap-server
 Now the server should start everytime you restart the system.
 
 ### IAP Configuration 
-During the first run of the application initialization IAP will create a hidden directory (.iap_2.0) in the home folder 
-of the user running the process (e.g. /home/phenopipe). In this folder there is the configuration
+During the first run of the application initialization IAP will create a hidden directory (.iap_2.0) in the folder /var/www/phenopipe. In this folder there is the configuration
 file of IAP (iap.ini). In this file you have to make all necessary configurations to be able to use IAP correctly. 
 
 You can either create an appropriate configuration on a client computer where you have access to IAPs GUI and the copy the 
