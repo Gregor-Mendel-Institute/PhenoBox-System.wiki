@@ -82,7 +82,7 @@ relevant parts to the server or edit the file directly.
 Passwords must be set on the server because a different key is used on each machine.
 You can encrypt the passwords on the server using the following command: 
 ```bash
-/var/wwww/phenopipe/phenopipe-iap-server/bin/phenopipe-iap-server ﻿-encrypt-pw yourPassword
+sudo -u phenopipe /var/wwww/phenopipe/phenopipe-iap-server/bin/phenopipe-iap-server ﻿-encrypt-pw yourPassword
 ```
 where phenopipe-iap-server is the built executable of the phenopipe server.
 This will give you something like this `﻿encrypted:N5YAdxcaKq8=`. Take the whole output
