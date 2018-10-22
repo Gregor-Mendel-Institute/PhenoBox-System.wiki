@@ -2,9 +2,28 @@
 
 First you need to [install MongoDb](https://docs.mongodb.com/v3.4/installation/#tutorials) 3.4. 
 
+Additionally we need Xvfb (X virtual frame buffer). 
+```bash
+sudo yum install xorg-x11-server-Xvfb
+```
+
 ### System Configuration
 
-First create a new user and group for running the phenopipe application:
+To run xvfb on startup we create a systemd service (/etc/systemd/system/xvfb.service):
+```ini
+[Unit]
+Description=virtual frame buffer X server for display 99
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/Xvfb :99 
+
+[Install]
+WantedBy=multi-user.target
+```
+
+
+Now create a new user and group for running the phenopipe application:
 
 ```bash
 sudo adduser -r -s /sbin/nologin phenopipe
@@ -17,7 +36,7 @@ sudo mkdir /var/www/phenopipe
 sudo chown phenopipe:phenopipe /var/www/phenopipe/
 ```
 
-If you don't have git installed alread install it (e.g. for centOS)
+If you don't have git installed already run:
 
 ```bash
 yum install git
@@ -62,6 +81,7 @@ Wants=network-online.target
 After=network-online.target
 
 [Service]
+Environment="DISPLAY=:99"
 ExecStart=/var/www/phenopipe/phenopipe-postprocess-server/bin/phenopipe-postprocess-server
 
 User=phenopipe
