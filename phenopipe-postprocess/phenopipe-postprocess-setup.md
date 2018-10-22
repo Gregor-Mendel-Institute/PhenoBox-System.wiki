@@ -1,9 +1,13 @@
 ## Phenopipe Postprocessing Server Setup
 
+This page describes setting the application up on CentOS 7. 
+
+
 First you need to [install MongoDb](https://docs.mongodb.com/v3.4/installation/#tutorials) 3.4. 
 
 Additionally we need Xvfb (X virtual frame buffer). 
 ```bash
+sudo yum groupinstall "X Window System"
 sudo yum install xorg-x11-server-Xvfb
 ```
 
@@ -22,6 +26,10 @@ ExecStart=/usr/bin/Xvfb :99
 WantedBy=multi-user.target
 ```
 
+Open the necessary port for accessing the service: 
+```bash
+sudo firewall-cmd --zone=public --permanent --add-port=50052/tcp 
+```
 
 Now create a new user and group for running the phenopipe application:
 
