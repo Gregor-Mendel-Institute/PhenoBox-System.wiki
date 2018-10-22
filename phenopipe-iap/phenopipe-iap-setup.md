@@ -1,8 +1,16 @@
 ## Phenopipe IAP Server Setup
 
+This page describes setting the application up on CentOS 7.
+
+
 First you need to [install MongoDb](https://docs.mongodb.com/v3.4/installation/#tutorials) 3.4. 
 
 ### System Configuration
+
+Open the necessary port for accessing the service:
+```bash
+sudo firewall-cmd --zone=public --permanent --add-port=50052/tcp 
+```
 
 Create a new system user and group for running the phenopipe application:
 
@@ -16,7 +24,7 @@ sudo mkdir /var/www/phenopipe
 sudo chown phenopipe:phenopipe /var/www/phenopipe/
 ```
 
-If you don't have git installed already install it. (e.g. for centOS)
+If you don't have git installed already run:
 ```bash
 yum install git
 ```
