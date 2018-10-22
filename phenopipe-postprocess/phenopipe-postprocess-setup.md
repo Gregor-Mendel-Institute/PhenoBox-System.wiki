@@ -5,6 +5,11 @@ This page describes setting the application up on CentOS 7.
 
 First you need to [install MongoDb](https://docs.mongodb.com/v3.4/installation/#tutorials) 3.4. 
 
+Install full java if only the headless version is installed:
+```bash
+sudo yum install java-1.8.0-openjdk java-1.8.0-openjdk-devel
+```
+
 Additionally we need Xvfb (X virtual frame buffer). 
 ```bash
 sudo yum groupinstall "X Window System"
